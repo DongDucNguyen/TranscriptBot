@@ -1,0 +1,40 @@
+TRANSCRIPTBOT - HƯỚNG DẪN CÀI ĐẶT
+=================================
+
+Bộ cài này dùng Python chính thức + thư viện từ PyPI, cài cho tài khoản hiện tại
+(không cần quyền admin). Cần Internet trong lúc cài. Kết quả transcript được lưu ở
+thư mục Documents/TranscriptBot.
+
+
+WINDOWS 10 / 11
+---------------
+1. Giải nén file .zip (chuột phải > Extract All). Không chạy trực tiếp bên trong file zip.
+2. Double-click  install.cmd
+   - Nếu máy chưa có Python 3.10+, bộ cài tự cài Python 3.12 bằng winget.
+     Nếu không được, cài từ https://www.python.org/downloads/ (tick "Add python.exe to PATH")
+     rồi chạy lại install.cmd.
+   - Nếu Windows hiện "Windows protected your PC": bấm "More info" > "Run anyway".
+3. Mở "TranscriptBot" từ Start Menu hoặc Desktop.
+
+Gỡ cài đặt: Settings > Apps > TranscriptBot > Uninstall
+(hoặc chạy %LOCALAPPDATA%\TranscriptBot\uninstall.cmd).
+
+
+macOS 11 trở lên (Intel và Apple Silicon)
+----------------------------------------
+1. Cài Python 3.12 từ https://www.python.org/downloads/macos/
+   (chọn "macOS 64-bit universal2 installer"). Bỏ qua nếu máy đã có Python 3.10+.
+2. Giải nén file .zip (double-click).
+3. Mở Terminal, gõ  bash  và một dấu cách, kéo file install.command vào cửa sổ Terminal,
+   rồi nhấn Enter. (Double-click install.command cũng được, nhưng macOS có thể chặn vì file
+   tải từ Internet: khi đó vào System Settings > Privacy & Security > "Open Anyway".)
+4. Mở TranscriptBot từ Launchpad hoặc thư mục ~/Applications.
+
+Gỡ cài đặt: chạy  bash ~/Library/Application\ Support/TranscriptBot/uninstall.command
+
+
+GHI CHÚ
+-------
+- Speech-to-Text (Whisper) là tùy chọn, bộ cài sẽ hỏi (tải thêm khoảng 300 MB).
+- Gỡ cài đặt không xóa thư mục Documents/TranscriptBot.
+- Cài lại (bản mới) chỉ cần chạy lại install, thư viện đã cài được giữ nguyên.

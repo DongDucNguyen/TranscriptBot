@@ -1,0 +1,2 @@
+# Speech-to-Text fallback (cần Python có wheel cho ctranslate2/av; khuyến nghị Python 3.11-3.12)
+faster-whisper>=1.0

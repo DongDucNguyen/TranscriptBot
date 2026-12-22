@@ -1,0 +1,5 @@
+youtube-transcript-api>=1.2,<2
+yt-dlp
+webvtt-py>=0.5
+fastapi>=0.110
+uvicorn>=0.29
